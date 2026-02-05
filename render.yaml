@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: my-telegram-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: 8213178576:AAEI7Ez9-gNEYl3PG-8p5pLyVr-ImBqd7XE
+        sync: false
